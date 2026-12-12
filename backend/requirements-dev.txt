@@ -1,5 +1,5 @@
 -r requirements.txt
-python-socketio[client]==5.18.1
+python-socketio[client]==5.19.0
 requests
 websocket-client
 pytest
